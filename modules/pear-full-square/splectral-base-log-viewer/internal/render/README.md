@@ -1,11 +1,11 @@
 # render
 
-Follows the component's Splectral inbox, makes each page asked for and asks the platform for its data.
+Follows the component's SPLectral inbox, makes each page asked for and asks the platform for its data.
 
 ## Signature
 
 `render({ side, installed, timeout, every })`: `side` the component's
-Splectral side of its mrepo's folder, `installed` its record there.
+SPLectral side of its mrepo's folder, `installed` its record there.
 
 ## Returns
 

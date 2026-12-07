@@ -1,8 +1,8 @@
 # base-component-log-viewer
 
-The log viewer, a Splectral component: one page showing the request log of any mrepo of the install.
+The log viewer, a SPLectral component: one page showing the request log of any mrepo of the install.
 
-A component is an app on Splectral: an mrepo Splectral deploys, this
+A component is an app on SPLectral: an mrepo SPLectral deploys, this
 package laid on top of it. Its page, served at its position, is the
 mrepo's request log, drawn (`crud/read "done/*" --flags
 layer=request`): `/log/` the root's requests in one table, the latest

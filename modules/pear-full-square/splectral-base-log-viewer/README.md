@@ -1,6 +1,6 @@
 # splectral-base-log-viewer
 
-The log viewer, a Splectral component: one page showing the request log of any mrepo of the install.
+The log viewer, a SPLectral component: one page showing the request log of any mrepo of the install.
 
 The request log is the log: the page is `crud/read "done/*" --flags
 layer=request` at the mrepo chosen, drawn: its requests in one table,
@@ -27,7 +27,7 @@ Below the position it is installed at, `log`:
 ## Design
 
 - **On the help viewer's pattern**: a standalone component, its program
-  following its Splectral inbox, each page made and answered; what the
+  following its SPLectral inbox, each page made and answered; what the
   two share is not factored out yet.
 - **No log of its own**: an mrepo's requests are in its request layer
   (`request/done`), a topic; nothing is copied, summarised or collected.

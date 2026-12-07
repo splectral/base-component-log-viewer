@@ -2,8 +2,8 @@
 
 Shows an mrepo's requests in a browser: its own request log, for any mrepo of the install.
 
-Splectral is deployed and in service, and a host is there. The viewer
-is installed as any Splectral component, in two halves; its page is an
+SPLectral is deployed and in service, and a host is there. The viewer
+is installed as any SPLectral component, in two halves; its page is an
 mrepo's request log read, `crud/read "done/*" --flags layer=request`.
 The steps beside this page, `steps.haicc`, are the same commands with
 what each answers.

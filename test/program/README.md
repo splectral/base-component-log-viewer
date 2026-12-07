@@ -5,7 +5,7 @@ The package's own test: its program, `run.js`, as its start hook starts it.
 ## What it checks
 
 - **Started as `runtime/start` starts it** (`--dir`, `--runtime`,
-  `--state`), against the component's Splectral side made in a temporary
+  `--state`), against the component's SPLectral side made in a temporary
   folder, its record.
 - **Its state**, written once it follows its inbox: the component.
 - **A page made over the boxes**: asked in its inbox for one mrepo, its
@@ -17,5 +17,5 @@ The package's own test: its program, `run.js`, as its start hook starts it.
 
 ## Not here
 
-The component installed on a running Splectral, its program started by
+The component installed on a running SPLectral, its program started by
 its hook: the `haicc` command's end to end test, `splectral.sh`.

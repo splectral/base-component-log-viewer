@@ -18,6 +18,6 @@ fails.
 
 ## Not here
 
-The component installed on a running Splectral, its program started by
+The component installed on a running SPLectral, its program started by
 its hook, a page served: the `haicc` command's end to end test,
 `splectral.sh`.
